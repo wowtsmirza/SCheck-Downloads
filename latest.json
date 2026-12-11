@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
-  "notes": "new, cleaner Layout menu.",
-  "windows": "https://github.com/wowtsmirza/SCheck-Downloads/releases/download/v1.1.1/SCheck-1.1.1-Setup.exe",
-  "mac": "https://github.com/wowtsmirza/SCheck-Downloads/releases/download/v1.1.1/SCheck-1.1.1-Mac.pkg"
+  "version": "1.1.3",
+  "notes": "cleaner screen without hover tips, bigger update box.",
+  "windows": "https://github.com/wowtsmirza/SCheck-Downloads/releases/download/v1.1.3/SCheck-1.1.3-Setup.exe",
+  "mac": ""
 }
